@@ -1,0 +1,82 @@
+[
+  {
+    "id": "demo-person-01",
+    "last_name": "Александров",
+    "first_name": "Александр",
+    "patronymic": "Сергеевич",
+    "position": "Начальник отдела эксплуатации",
+    "organization_id": "demo-ost-nord"
+  },
+  {
+    "id": "demo-person-02",
+    "last_name": "Снегирёва",
+    "first_name": "Мария",
+    "patronymic": "Викторовна",
+    "position": "Ведущий инженер",
+    "organization_id": "demo-ost-nord"
+  },
+  {
+    "id": "demo-person-03",
+    "last_name": "Речнов",
+    "first_name": "Иван",
+    "patronymic": "Алексеевич",
+    "position": "Заместитель главного инженера",
+    "organization_id": "demo-ost-nord"
+  },
+  {
+    "id": "demo-person-04",
+    "last_name": "Зимина",
+    "first_name": "Ольга",
+    "patronymic": "",
+    "position": "Инженер по эксплуатации",
+    "organization_id": "demo-ost-nord"
+  },
+  {
+    "id": "demo-person-05",
+    "last_name": "Вельская",
+    "first_name": "Елена",
+    "patronymic": "Андреевна",
+    "position": "Главный специалист",
+    "organization_id": "demo-ost-vesna"
+  },
+  {
+    "id": "demo-person-06",
+    "last_name": "Светлов",
+    "first_name": "Михаил",
+    "patronymic": "Ильич",
+    "position": "Начальник службы эксплуатации",
+    "organization_id": "demo-ost-vesna"
+  },
+  {
+    "id": "demo-person-07",
+    "last_name": "Ветрова",
+    "first_name": "Вера",
+    "patronymic": "Павловна",
+    "position": "Руководитель группы",
+    "organization_id": "demo-rnu-zarya"
+  },
+  {
+    "id": "demo-person-08",
+    "last_name": "Лучин",
+    "first_name": "Артём",
+    "patronymic": "",
+    "position": "Инженер",
+    "organization_id": "demo-rnu-zarya"
+  },
+  {
+    "id": "demo-person-09",
+    "last_name": "Морозова",
+    "first_name": "Анна",
+    "patronymic": "Игоревна",
+    "position": "Главный инженер",
+    "organization_id": "demo-rnu-mayak"
+  },
+  {
+    "id": "demo-person-10",
+    "last_name": "Беляев",
+    "first_name": "Дмитрий",
+    "patronymic": "Олегович",
+    "position": "Ведущий специалист",
+    "organization_id": "demo-rnu-mayak"
+  }
+]
